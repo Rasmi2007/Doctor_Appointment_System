@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #007bff;
+  padding: 15px;
+  color: white;
+}
+
+.navbar a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+}
+
+.login-container button {
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+.home {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.home button {
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  border: none;
+}
+
+.container {
+  padding: 20px;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 15px;
+  background: blue;
+  color: white;
+  text-decoration: none;
+  margin-top: 10px;
+}
+/* Home Page Styling */
+.home-container {
+  text-align: center;
+}
+
+.hero {
+  background: linear-gradient(to right, #007bff, #00c6ff);
+  color: white;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.hero button {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: white;
+  color: #007bff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #e6e6e6;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
